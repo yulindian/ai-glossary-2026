@@ -1,0 +1,1784 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 年末 AI 入门词汇图鉴 · 鱼鳞AI版</title>
+  <meta name="description" content="2026 年末 AI 入门 28 个高频词，一图一卡大白话讲透。" />
+  <link rel="icon" href="assets/yulin-avatar.png" type="image/png" />
+  <style>
+    :root {
+      --bg: #f6f4ee;
+      --surface: #ffffff;
+      --stage: #faf7f0;
+      --surface-subtle: #f0ece2;
+      --border: #e5dfd2;
+      --border-strong: #cfc7b5;
+      --ink: #1a1b19;
+      --ink-secondary: #565a54;
+      --ink-muted: #868981;
+      --accent: #1f5c42;
+      --accent-soft: #eaf4ee;
+      --accent-border: #bdd9ca;
+      --brand: #e86a17;
+      --brand-soft: #fdf2e7;
+      --brand-border: #f3cea8;
+      --warn-bg: #fef4e4;
+      --warn-ink: #8a4c0e;
+      --warn-border: #efd1a0;
+      --tag-basic-bg: #eaf4ee;
+      --tag-basic-ink: #1d573e;
+      --tag-pro-bg: #ebf2fa;
+      --tag-pro-ink: #224d7a;
+      --tag-build-bg: #fdf2e7;
+      --tag-build-ink: #9c4710;
+      --tag-trend-bg: #efeee8;
+      --tag-trend-ink: #555751;
+      --shadow-sm: 0 1px 3px rgba(26, 27, 25, 0.04);
+      --shadow-card: 0 2px 10px rgba(26, 27, 25, 0.04);
+      --shadow-hover: 0 14px 32px rgba(26, 27, 25, 0.09);
+      --shadow-modal: 0 28px 70px rgba(20, 22, 20, 0.22);
+      --radius-xl: 22px;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+    }
+
+    [data-theme="dark"] {
+      --bg: #121413;
+      --surface: #1a1d1b;
+      --stage: #202422;
+      --surface-subtle: #252a27;
+      --border: #2e3430;
+      --border-strong: #414944;
+      --ink: #eeefe9;
+      --ink-secondary: #a5aca6;
+      --ink-muted: #788079;
+      --accent: #52b788;
+      --accent-soft: rgba(82, 183, 136, 0.14);
+      --accent-border: rgba(82, 183, 136, 0.34);
+      --brand: #f28638;
+      --brand-soft: rgba(242, 134, 56, 0.14);
+      --brand-border: rgba(242, 134, 56, 0.34);
+      --warn-bg: rgba(235, 162, 62, 0.14);
+      --warn-ink: #f2be72;
+      --warn-border: rgba(235, 162, 62, 0.32);
+      --tag-basic-bg: rgba(82, 183, 136, 0.15);
+      --tag-basic-ink: #74c69d;
+      --tag-pro-bg: rgba(96, 165, 250, 0.15);
+      --tag-pro-ink: #93c5fd;
+      --tag-build-bg: rgba(242, 134, 56, 0.16);
+      --tag-build-ink: #f6a463;
+      --tag-trend-bg: rgba(163, 163, 163, 0.15);
+      --tag-trend-ink: #c4c7c2;
+      --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.25);
+      --shadow-hover: 0 16px 36px rgba(0, 0, 0, 0.42);
+      --shadow-modal: 0 32px 80px rgba(0, 0, 0, 0.6);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      min-height: 100vh;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    body.modal-open { overflow: hidden; }
+    button, input { font: inherit; color: inherit; }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .site-header {
+      padding: 36px 0 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-avatar-wrap {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: var(--brand-soft);
+      border: 2px solid var(--brand-border);
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: 0 3px 10px rgba(232, 106, 23, 0.12);
+    }
+    .brand-avatar-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .brand-title-col h1 {
+      font-size: clamp(1.55rem, 2.8vw, 2.1rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+    }
+
+    .brand-byline {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 4px;
+      font-size: 0.85rem;
+      color: var(--ink-secondary);
+    }
+
+    .brand-name {
+      font-weight: 700;
+      color: var(--brand);
+    }
+
+    .icon-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--ink-secondary);
+      box-shadow: var(--shadow-sm);
+      transition: all 0.15s ease;
+    }
+    .icon-btn:hover { border-color: var(--border-strong); color: var(--ink); }
+
+    /* Unified U-Shaped Chain Panel */
+    .overview-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 18px 20px 20px;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .panel-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .panel-title {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .u-chain {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .u-row {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 18px;
+      position: relative;
+    }
+
+    .u-node {
+      position: relative;
+      background: var(--stage);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 10px 11px;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      transition: transform 0.16s ease, border-color 0.16s ease, background-color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .u-node:hover {
+      background: var(--brand-soft);
+      border-color: var(--brand-border);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(232, 106, 23, 0.1);
+    }
+
+    .u-step {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 700;
+      color: var(--brand);
+      line-height: 1;
+      margin-bottom: 2px;
+    }
+
+    .u-name {
+      font-size: 0.86rem;
+      font-weight: 750;
+      color: var(--ink);
+      line-height: 1.25;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .u-role {
+      font-size: 0.74rem;
+      color: var(--ink-secondary);
+      line-height: 1.3;
+    }
+
+    /* Arrows between nodes on desktop */
+    .u-row-top .u-node:not(:last-child)::after {
+      content: "→";
+      position: absolute;
+      right: -15px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      pointer-events: none;
+    }
+
+    .u-row-bottom .u-node:not(:first-child)::before {
+      content: "←";
+      position: absolute;
+      left: -15px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      pointer-events: none;
+    }
+
+    /* Right-side U-turn connector */
+    .u-turn-bar {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 18px;
+      height: 22px;
+      align-items: center;
+    }
+
+    .u-turn-cell {
+      grid-column: 6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--brand);
+      font-size: 0.85rem;
+      font-weight: 700;
+      user-select: none;
+    }
+
+    .u-row-mobile {
+      display: none;
+    }
+
+    /* Sticky Controls */
+    .controls-sticky {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: color-mix(in srgb, var(--bg) 92%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      padding: 12px 0;
+      margin-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .controls-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+
+    .search-box { position: relative; flex: 1 1 260px; }
+    .search-icon {
+      position: absolute; left: 13px; top: 50%; transform: translateY(-50%);
+      color: var(--ink-muted); pointer-events: none; width: 16px; height: 16px;
+    }
+    .search-input {
+      width: 100%; height: 40px; padding: 0 36px;
+      border-radius: var(--radius-md); border: 1px solid var(--border);
+      background: var(--surface); font-size: 0.9rem; outline: none;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    .search-input:focus { border-color: var(--brand); box-shadow: 0 0 0 3px var(--brand-soft); }
+
+    .search-clear {
+      position: absolute; right: 8px; top: 50%; transform: translateY(-50%);
+      width: 24px; height: 24px; border: none; background: none;
+      color: var(--ink-muted); cursor: pointer; border-radius: 50%;
+      display: none; align-items: center; justify-content: center; font-size: 1rem;
+    }
+    .search-clear.visible { display: inline-flex; }
+    .search-clear:hover { background: var(--surface-subtle); color: var(--ink); }
+
+    .tabs-row {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 10px; flex-wrap: wrap;
+    }
+    .pill-group { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+
+    .filter-pill {
+      border: 1px solid var(--border); background: var(--surface); color: var(--ink-secondary);
+      border-radius: 999px; padding: 5px 13px; font-size: 0.81rem; font-weight: 500; cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .filter-pill:hover { border-color: var(--border-strong); color: var(--ink); }
+    .filter-pill.active { background: var(--ink); border-color: var(--ink); color: var(--bg); font-weight: 600; }
+
+    .sub-pill {
+      border: 1px solid transparent; background: transparent; color: var(--ink-muted);
+      border-radius: 999px; padding: 4px 10px; font-size: 0.79rem; cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .sub-pill:hover { color: var(--ink); background: var(--surface-subtle); }
+    .sub-pill.active { background: var(--accent-soft); color: var(--accent); border-color: var(--accent-border); font-weight: 600; }
+
+    /* Layer Sections & Illustrated Cards */
+    .layers-container {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      padding-bottom: 48px;
+    }
+
+    .layer-head {
+      display: flex; align-items: baseline; justify-content: space-between;
+      margin-bottom: 16px;
+    }
+    .layer-title { font-size: 1.12rem; font-weight: 800; display: flex; align-items: center; gap: 10px; letter-spacing: -0.01em; }
+    .layer-num {
+      font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700;
+      color: var(--brand); background: var(--brand-soft); border: 1px solid var(--brand-border);
+      padding: 2px 8px; border-radius: 7px;
+    }
+    .layer-count { font-family: var(--font-mono); font-size: 0.8rem; color: var(--ink-muted); }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .term-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-card);
+      cursor: pointer;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, border-color 0.2s ease;
+    }
+    .term-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--brand-border);
+    }
+
+    .card-visual {
+      background: var(--stage);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 18px 10px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 156px;
+      overflow: hidden;
+    }
+
+    .card-visual.has-img {
+      padding: 0;
+      aspect-ratio: 16 / 9;
+    }
+
+    .card-visual img.card-art {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .modal-visual.has-img {
+      padding: 0;
+    }
+
+    .modal-visual img.card-art {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card-visual svg {
+      width: 100%;
+      max-width: 300px;
+      height: auto;
+      display: block;
+    }
+
+    .visual-num {
+      position: absolute;
+      top: 10px;
+      left: 14px;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    .diff-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 2px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .visual-diff {
+      position: absolute;
+      top: 10px;
+      right: 12px;
+    }
+    .diff-basic { background: var(--tag-basic-bg); color: var(--tag-basic-ink); }
+    .diff-pro { background: var(--tag-pro-bg); color: var(--tag-pro-ink); }
+    .diff-build { background: var(--tag-build-bg); color: var(--tag-build-ink); }
+    .diff-trend { background: var(--tag-trend-bg); color: var(--tag-trend-ink); }
+
+    .card-body {
+      padding: 16px 20px 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .card-title-line {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+
+    .term-name {
+      font-size: 1.08rem;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+    }
+
+    .term-en {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--ink-muted);
+    }
+
+    .term-summary {
+      font-size: 0.91rem;
+      color: var(--ink-secondary);
+      line-height: 1.62;
+    }
+
+    /* Modal Popup Card */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(20, 22, 20, 0.46);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+    .modal-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      width: 100%;
+      max-width: 620px;
+      max-height: 90vh;
+      overflow-y: auto;
+      box-shadow: var(--shadow-modal);
+      transform: translateY(14px) scale(0.98);
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+      position: relative;
+    }
+    .modal-backdrop.open .modal-card {
+      transform: translateY(0) scale(1);
+    }
+
+    .modal-visual {
+      background: var(--stage);
+      border-bottom: 1px solid var(--border);
+      padding: 24px 28px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .modal-visual svg {
+      width: 100%;
+      max-width: 340px;
+      height: auto;
+      display: block;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      font-size: 1.15rem;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.15s ease;
+    }
+    .modal-close:hover {
+      border-color: var(--border-strong);
+      color: var(--ink);
+      transform: rotate(90deg);
+    }
+
+    .modal-body {
+      padding: 22px 26px 24px;
+    }
+
+    .modal-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      font-family: var(--font-mono);
+    }
+
+    .modal-title {
+      font-size: 1.45rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      margin-bottom: 10px;
+    }
+
+    .modal-summary {
+      font-size: 0.96rem;
+      color: var(--ink);
+      line-height: 1.68;
+      margin-bottom: 18px;
+    }
+
+    .modal-mini-cards {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .mini-card {
+      background: var(--stage);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px 15px;
+      font-size: 0.89rem;
+      color: var(--ink-secondary);
+      line-height: 1.64;
+    }
+
+    .mini-card-head {
+      font-size: 0.77rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .mini-card.tip-card {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--ink);
+    }
+    .mini-card.tip-card .mini-card-head { color: var(--accent); }
+
+    .mini-card.warn-card {
+      background: var(--warn-bg);
+      border-color: var(--warn-border);
+      color: var(--warn-ink);
+    }
+    .mini-card.warn-card .mini-card-head { color: var(--warn-ink); }
+
+    .example-quote {
+      margin-top: 7px;
+      padding: 8px 11px;
+      background: var(--surface);
+      border-radius: var(--radius-sm);
+      font-size: 0.84rem;
+      color: var(--ink);
+      border-left: 3px solid var(--brand);
+    }
+
+    .modal-footer {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .related-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .related-label { font-size: 0.76rem; color: var(--ink-muted); }
+    .related-link {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 0.77rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .related-link:hover {
+      border-color: var(--brand-border);
+      color: var(--brand);
+      background: var(--brand-soft);
+    }
+
+    .modal-nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .nav-step-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      border-radius: 8px;
+      padding: 5px 11px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .nav-step-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--ink);
+    }
+
+    .empty-state {
+      text-align: center; padding: 56px 20px; background: var(--surface);
+      border: 1px solid var(--border); border-radius: var(--radius-lg); color: var(--ink-secondary);
+    }
+    .empty-state button {
+      margin-top: 14px; padding: 8px 16px; border-radius: var(--radius-md);
+      border: 1px solid var(--border-strong); background: var(--surface); cursor: pointer;
+    }
+
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 22px 0 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+    .site-footer a { color: var(--ink-secondary); text-decoration: none; }
+    .site-footer a:hover { color: var(--brand); }
+
+    @media (max-width: 900px) {
+      .cards-grid { grid-template-columns: 1fr; }
+      .u-chain-desktop { display: none; }
+      .u-row-mobile {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+      }
+    }
+    @media (max-width: 600px) {
+      .container { padding: 0 16px; }
+      .site-header { padding: 26px 0 16px; }
+      .u-row-mobile { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .modal-body { padding: 18px 18px 20px; }
+      .modal-visual { padding: 20px 18px 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header" id="top">
+      <div class="brand-lockup">
+        <div class="brand-avatar-wrap">
+          <img src="assets/yulin-avatar.png" alt="鱼鳞AI版" />
+        </div>
+        <div class="brand-title-col">
+          <h1>2026 年末 AI 入门词汇图鉴</h1>
+          <div class="brand-byline">
+            <span class="brand-name">鱼鳞AI版</span>
+            <span>·</span>
+            <span>28 张图解卡片，点击查看详情</span>
+          </div>
+        </div>
+      </div>
+
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="切换深浅色主题" title="切换深浅色主题">
+        <svg id="themeIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </header>
+
+    <section class="overview-panel" aria-label="从聊天到干活的 U 型使用链">
+      <div class="panel-head">
+        <span class="panel-title">从聊天到干活的一条使用链</span>
+      </div>
+      <div id="uChainRoot"></div>
+    </section>
+
+    <div class="controls-sticky">
+      <div class="controls-row">
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            id="searchInput"
+            class="search-input"
+            type="search"
+            placeholder="搜词条、英文缩写或使用场景（按 / 聚焦）"
+            autocomplete="off"
+          />
+          <button id="searchClear" class="search-clear" type="button" aria-label="清空搜索">×</button>
+        </div>
+      </div>
+
+      <div class="tabs-row">
+        <div class="pill-group" id="layerTabs" role="tablist" aria-label="按层级筛选"></div>
+        <div class="pill-group" id="diffFilters" aria-label="按难度筛选"></div>
+      </div>
+    </div>
+
+    <main class="layers-container" id="layersContainer"></main>
+
+    <footer class="site-footer">
+      <span>鱼鳞AI版 · 2026.12 · MIT 开源</span>
+      <div style="display:flex;gap:16px;align-items:center">
+        <a href="https://github.com/yulindian/ai-glossary-2026" target="_blank" rel="noopener noreferrer">GitHub 开源仓库 ↗</a>
+        <a href="#top">回到顶部 ↑</a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Modal Card -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-card" id="modalCard"></div>
+  </div>
+
+  <script>
+    function safeGet(key) {
+      try { return window.localStorage.getItem(key); } catch (_) { return null; }
+    }
+    function safeSet(key, val) {
+      try { window.localStorage.setItem(key, val); } catch (_) {}
+    }
+
+    const LAYERS = [
+      { id: 1, name: "先认识你每天打开的 AI", short: "1. 认识模型" },
+      { id: 2, name: "怎么让 AI 听懂你、不失忆", short: "2. 用好 AI" },
+      { id: 3, name: "从「陪聊」到「帮你干活」", short: "3. 让 AI 干活" },
+      { id: 4, name: "小白也能动手做东西 & 看懂圈子", short: "4. 造物与圈子" }
+    ];
+
+    const DIFFS = [
+      { id: "all", label: "全部难度" },
+      { id: "新手必会", label: "新手必会" },
+      { id: "进阶提效", label: "进阶提效" },
+      { id: "动手造物", label: "动手造物" },
+      { id: "看懂圈子", label: "看懂圈子" }
+    ];
+
+    const U_CHAIN = [
+      { id: "llm", name: "LLM 大模型", role: "负责思考" },
+      { id: "multimodal", name: "多模态", role: "能看能听" },
+      { id: "token", name: "Token", role: "计量计费" },
+      { id: "prompt", name: "Prompt", role: "负责下任务" },
+      { id: "context", name: "Context", role: "当前记忆" },
+      { id: "rag", name: "RAG", role: "负责查资料" },
+      { id: "agent", name: "Agent", role: "负责做决定" },
+      { id: "mcp", name: "MCP", role: "连接外部工具" },
+      { id: "workflow", name: "Workflow", role: "固定执行流程" },
+      { id: "skill", name: "Skill", role: "提供专业方法" },
+      { id: "vibe-coding", name: "Vibe Coding", role: "聊天做产品" },
+      { id: "github", name: "GitHub", role: "开源与上线" }
+    ];
+
+    /* 28 conceptual mini-illustrations (280x112 editorial diagram style) */
+    const ILLUSTRATIONS = {
+      "llm": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="24" y="24" width="76" height="64" rx="12" fill="#FFF" stroke="#1D1E1C" stroke-width="2"/>
+        <rect x="34" y="36" width="40" height="8" rx="4" fill="#EFECE4"/>
+        <rect x="44" y="50" width="46" height="8" rx="4" fill="#FDF2E7" stroke="#E86A17" stroke-width="1.2"/>
+        <text x="62" y="79" text-anchor="middle" font-size="10" font-weight="600" fill="#565A54">App 外壳</text>
+        <path d="M108 56h36" stroke="#1D1E1C" stroke-width="2" stroke-dasharray="4 4"/>
+        <path d="M138 51l6 5-6 5" stroke="#1D1E1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="154" y="20" width="102" height="72" rx="18" fill="#EAF4EE" stroke="#1F5C42" stroke-width="2"/>
+        <circle cx="188" cy="48" r="3" fill="#1F5C42"/><circle cx="222" cy="48" r="3" fill="#1F5C42"/>
+        <path d="M196 58c4 4 14 4 18 0" stroke="#E86A17" stroke-width="2.2" stroke-linecap="round"/>
+        <text x="205" y="80" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1F5C42">LLM 大脑</text>
+      </svg>`,
+
+      "model-version": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="34" y="64" width="54" height="30" rx="8" fill="#FFF" stroke="#CFC7B5" stroke-width="1.8"/>
+        <text x="61" y="83" text-anchor="middle" font-size="11" font-weight="600" fill="#868981">v4.0</text>
+        <rect x="110" y="44" width="58" height="50" rx="8" fill="#EAF4EE" stroke="#1F5C42" stroke-width="1.8"/>
+        <text x="139" y="73" text-anchor="middle" font-size="11" font-weight="700" fill="#1F5C42">v5.5</text>
+        <rect x="188" y="22" width="64" height="72" rx="10" fill="#FDF2E7" stroke="#E86A17" stroke-width="2"/>
+        <text x="220" y="56" text-anchor="middle" font-size="12" font-weight="800" fill="#E86A17">v6.3</text>
+        <text x="220" y="75" text-anchor="middle" font-size="9.5" font-weight="600" fill="#9C4710">更聪明</text>
+        <path d="M56 52l68-22 64-16" stroke="#E86A17" stroke-width="1.8" stroke-dasharray="3 3" stroke-linecap="round"/>
+      </svg>`,
+
+      "multimodal": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="20" y="16" width="52" height="24" rx="7" fill="#FFF" stroke="#1D1E1C" stroke-width="1.6"/>
+        <text x="46" y="32" text-anchor="middle" font-size="10" font-weight="600" fill="#1D1E1C">文字</text>
+        <rect x="20" y="45" width="52" height="24" rx="7" fill="#FFF" stroke="#1D1E1C" stroke-width="1.6"/>
+        <text x="46" y="61" text-anchor="middle" font-size="10" font-weight="600" fill="#1D1E1C">图片</text>
+        <rect x="20" y="74" width="52" height="24" rx="7" fill="#FFF" stroke="#1D1E1C" stroke-width="1.6"/>
+        <text x="46" y="90" text-anchor="middle" font-size="10" font-weight="600" fill="#1D1E1C">音视频</text>
+        <path d="M76 28l48 24M76 57h48M76 86l48-24" stroke="#1F5C42" stroke-width="1.8" stroke-linecap="round"/>
+        <rect x="132" y="24" width="126" height="64" rx="16" fill="#FDF2E7" stroke="#E86A17" stroke-width="2"/>
+        <text x="195" y="53" text-anchor="middle" font-size="12" font-weight="800" fill="#E86A17">一个大脑</text>
+        <text x="195" y="71" text-anchor="middle" font-size="10" font-weight="600" fill="#565A54">能看 · 能听 · 能生成</text>
+      </svg>`,
+
+      "token": `<svg viewBox="0 0 280 112" fill="none">
+        <text x="140" y="26" text-anchor="middle" font-size="11" fill="#868981">输入一句话，AI 会切成小块计费</text>
+        <rect x="24" y="40" width="68" height="38" rx="9" fill="#FFF" stroke="#1D1E1C" stroke-width="2"/>
+        <text x="58" y="63" text-anchor="middle" font-size="12" font-weight="700" fill="#1D1E1C">今天</text>
+        <rect x="106" y="40" width="68" height="38" rx="9" fill="#EAF4EE" stroke="#1F5C42" stroke-width="2"/>
+        <text x="140" y="63" text-anchor="middle" font-size="12" font-weight="700" fill="#1F5C42">天气</text>
+        <rect x="188" y="40" width="68" height="38" rx="9" fill="#FDF2E7" stroke="#E86A17" stroke-width="2"/>
+        <text x="222" y="63" text-anchor="middle" font-size="12" font-weight="700" fill="#E86A17">真好</text>
+        <path d="M99 36v46M181 36v46" stroke="#CFC7B5" stroke-width="1.6" stroke-dasharray="3 3"/>
+        <text x="140" y="98" text-anchor="middle" font-size="10" font-weight="600" fill="#565A54">≈ 3 个 Token（词元）</text>
+      </svg>`,
+
+      "hallucination": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="20" y="22" width="122" height="68" rx="12" fill="#FFF" stroke="#1D1E1C" stroke-width="1.8"/>
+        <text x="81" y="44" text-anchor="middle" font-size="10" font-weight="700" fill="#1D1E1C">AI 一本正经地说：</text>
+        <text x="81" y="63" text-anchor="middle" font-size="10" fill="#565A54">《2025 量子养猫》</text>
+        <text x="81" y="78" text-anchor="middle" font-size="9" fill="#868981">作者：张三 · 知网</text>
+        <path d="M148 56h20" stroke="#E86A17" stroke-width="2"/>
+        <rect x="174" y="26" width="86" height="60" rx="12" fill="#FEF4E4" stroke="#E86A17" stroke-width="2"/>
+        <text x="217" y="52" text-anchor="middle" font-size="13" font-weight="800" fill="#E86A17">查无此文</text>
+        <text x="217" y="71" text-anchor="middle" font-size="9.5" fill="#8A4C0E">顺嘴编出来的</text>
+      </svg>`,
+
+      "gacha": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="34" y="28" width="58" height="68" rx="10" fill="#F0ECE2" stroke="#CFC7B5" stroke-width="1.6" transform="rotate(-6 63 62)"/>
+        <text x="61" y="65" text-anchor="middle" font-size="12" font-weight="700" fill="#868981">一般</text>
+        <rect x="188" y="28" width="58" height="68" rx="10" fill="#F0ECE2" stroke="#CFC7B5" stroke-width="1.6" transform="rotate(6 217 62)"/>
+        <text x="219" y="65" text-anchor="middle" font-size="12" font-weight="700" fill="#868981">重来</text>
+        <rect x="105" y="16" width="70" height="82" rx="12" fill="#FDF2E7" stroke="#E86A17" stroke-width="2.2"/>
+        <text x="140" y="52" text-anchor="middle" font-size="16" font-weight="800" fill="#E86A17">SSR ★</text>
+        <text x="140" y="75" text-anchor="middle" font-size="10" font-weight="600" fill="#9C4710">就这张！</text>
+      </svg>`,
+
+      "prompt": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="20" y="20" width="108" height="72" rx="12" fill="#F0ECE2" stroke="#CFC7B5" stroke-width="1.6"/>
+        <text x="74" y="42" text-anchor="middle" font-size="10" font-weight="700" fill="#868981">模糊指令 ✗</text>
+        <text x="74" y="64" text-anchor="middle" font-size="11" fill="#565A54">“帮我做个网站”</text>
+        <rect x="142" y="20" width="118" height="72" rx="12" fill="#EAF4EE" stroke="#1F5C42" stroke-width="2"/>
+        <text x="201" y="40" text-anchor="middle" font-size="10" font-weight="700" fill="#1F5C42">清晰任务单 ✓</text>
+        <text x="201" y="59" text-anchor="middle" font-size="10" fill="#1D1E1C">宝妈日常记账</text>
+        <text x="201" y="76" text-anchor="middle" font-size="10" fill="#1D1E1C">手机端优先 · 分类</text>
+      </svg>`,
+
+      "context": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="16" y="34" width="54" height="44" rx="8" fill="#F0ECE2" stroke="#CFC7B5" stroke-width="1.5" stroke-dasharray="3 3"/>
+        <text x="43" y="54" text-anchor="middle" font-size="9.5" fill="#868981">最早的话</text>
+        <text x="43" y="68" text-anchor="middle" font-size="9" fill="#868981">被挤出</text>
+        <rect x="82" y="18" width="180" height="76" rx="14" fill="#FFF" stroke="#1F5C42" stroke-width="2"/>
+        <text x="172" y="36" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1F5C42">当前上下文窗口（AI 能看到的范围）</text>
+        <rect x="96" y="46" width="66" height="34" rx="7" fill="#EAF4EE"/>
+        <text x="129" y="67" text-anchor="middle" font-size="10" fill="#1F5C42">聊天记录</text>
+        <rect x="174" y="46" width="74" height="34" rx="7" fill="#FDF2E7"/>
+        <text x="211" y="67" text-anchor="middle" font-size="10" fill="#E86A17">上传的文件</text>
+      </svg>`,
+
+      "memory": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="20" y="26" width="76" height="58" rx="11" fill="#FFF" stroke="#1D1E1C" stroke-width="1.8"/>
+        <text x="58" y="51" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1D1E1C">昨天的对话</text>
+        <text x="58" y="68" text-anchor="middle" font-size="9.5" fill="#868981">喜欢简洁风</text>
+        <path d="M100 55h80" stroke="#E86A17" stroke-width="2.2" stroke-dasharray="4 3"/>
+        <rect x="116" y="42" width="48" height="26" rx="13" fill="#FDF2E7" stroke="#E86A17" stroke-width="1.6"/>
+        <text x="140" y="59" text-anchor="middle" font-size="9.5" font-weight="700" fill="#E86A17">记住你</text>
+        <rect x="184" y="26" width="76" height="58" rx="11" fill="#EAF4EE" stroke="#1F5C42" stroke-width="2"/>
+        <text x="222" y="51" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1F5C42">新开窗口</text>
+        <text x="222" y="68" text-anchor="middle" font-size="9.5" fill="#1F5C42">依然懂你</text>
+      </svg>`,
+
+      "knowledge-base": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="28" y="20" width="128" height="72" rx="12" fill="#FFF" stroke="#1D1E1C" stroke-width="1.8"/>
+        <rect x="40" y="32" width="32" height="48" rx="5" fill="#EAF4EE" stroke="#1F5C42" stroke-width="1.5"/>
+        <text x="56" y="60" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1F5C42">定位</text>
+        <rect x="77" y="32" width="32" height="48" rx="5" fill="#FDF2E7" stroke="#E86A17" stroke-width="1.5"/>
+        <text x="93" y="60" text-anchor="middle" font-size="9.5" font-weight="700" fill="#E86A17">模板</text>
+        <rect x="114" y="32" width="32" height="48" rx="5" fill="#EBF2FA" stroke="#224D7A" stroke-width="1.5"/>
+        <text x="130" y="60" text-anchor="middle" font-size="9.5" font-weight="700" fill="#224D7A">案例</text>
+        <path d="M162 56h28" stroke="#1D1E1C" stroke-width="2"/>
+        <path d="M185 51l5 5-5 5" stroke="#1D1E1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="196" y="34" width="58" height="44" rx="12" fill="#EAF4EE" stroke="#1F5C42" stroke-width="2"/>
+        <text x="225" y="60" text-anchor="middle" font-size="11" font-weight="700" fill="#1F5C42">随时查</text>
+      </svg>`,
+
+      "rag": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="20" y="22" width="66" height="68" rx="10" fill="#FFF" stroke="#1D1E1C" stroke-width="1.8"/>
+        <path d="M32 38h42M32 50h42M32 62h42M32 74h26" stroke="#CFC7B5" stroke-width="3" stroke-linecap="round"/>
+        <path d="M32 50h42" stroke="#E86A17" stroke-width="3.5" stroke-linecap="round"/>
+        <circle cx="136" cy="52" r="22" fill="#FDF2E7" stroke="#E86A17" stroke-width="2"/>
+        <text x="136" y="56" text-anchor="middle" font-size="10" font-weight="700" fill="#E86A17">先查再答</text>
+        <path d="M90 56h20M162 56h22" stroke="#1D1E1C" stroke-width="1.8"/>
+        <rect x="190" y="28" width="70" height="56" rx="12" fill="#EAF4EE" stroke="#1F5C42" stroke-width="2"/>
+        <text x="225" y="53" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1F5C42">精准回答</text>
+        <text x="225" y="70" text-anchor="middle" font-size="9" fill="#565A54">有据可查</text>
+      </svg>`,
+
+      "markdown": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="22" y="22" width="102" height="68" rx="10" fill="#1D1E1C"/>
+        <text x="34" y="45" font-family="monospace" font-size="11" fill="#F29E52"># 标题</text>
+        <text x="34" y="63" font-family="monospace" font-size="10" fill="#EEEFE9">**重点加粗**</text>
+        <text x="34" y="79" font-family="monospace" font-size="10" fill="#74C69D">- 列表要点</text>
+        <path d="M132 56h20" stroke="#1D1E1C" stroke-width="2"/>
+        <path d="M147 51l5 5-5 5" stroke="#1D1E1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="160" y="22" width="98" height="68" rx="10" fill="#FFF" stroke="#1D1E1C" stroke-width="1.8"/>
+        <text x="174" y="45" font-size="13" font-weight="800" fill="#1D1E1C">标题</text>
+        <text x="174" y="63" font-size="10.5" font-weight="700" fill="#1F5C42">重点加粗</text>
+        <text x="174" y="79" font-size="10" fill="#565A54">• 列表要点</text>
+      </svg>`,
+
+      "agent": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="22" y="38" width="54" height="36" rx="9" fill="#FFF" stroke="#1D1E1C" stroke-width="1.8"/>
+        <text x="49" y="60" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1D1E1C">给目标</text>
+        <rect x="96" y="18" width="88" height="76" rx="16" fill="#FDF2E7" stroke="#E86A17" stroke-width="2"/>
+        <text x="140" y="42" text-anchor="middle" font-size="10" font-weight="700" fill="#E86A17">拆计划 → 调工具</text>
+        <text x="140" y="60" text-anchor="middle" font-size="10" font-weight="700" fill="#1F5C42">↻ 查错再改</text>
+        <text x="140" y="79" text-anchor="middle" font-size="9.5" fill="#565A54">自己跑完闭环</text>
+        <rect x="204" y="38" width="54" height="36" rx="9" fill="#EAF4EE" stroke="#1F5C42" stroke-width="2"/>
+        <text x="231" y="60" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1F5C42">交成品</text>
+        <path d="M78 56h15M187 56h14" stroke="#1D1E1C" stroke-width="2"/>
+      </svg>`,
+
+      "mcp": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="20" y="34" width="66" height="44" rx="12" fill="#EAF4EE" stroke="#1F5C42" stroke-width="2"/>
+        <text x="53" y="60" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1F5C42">AI 大脑</text>
+        <rect x="108" y="40" width="54" height="32" rx="8" fill="#FDF2E7" stroke="#E86A17" stroke-width="2"/>
+        <text x="135" y="60" text-anchor="middle" font-size="10.5" font-weight="800" fill="#E86A17">MCP</text>
+        <path d="M88 56h18M164 46l34-20M164 56h34M164 66l34 20" stroke="#1D1E1C" stroke-width="1.8" stroke-linecap="round"/>
+        <rect x="202" y="14" width="56" height="22" rx="6" fill="#FFF" stroke="#1D1E1C" stroke-width="1.5"/>
+        <text x="230" y="29" text-anchor="middle" font-size="9.5" fill="#1D1E1C">本地文件</text>
+        <rect x="202" y="45" width="56" height="22" rx="6" fill="#FFF" stroke="#1D1E1C" stroke-width="1.5"/>
+        <text x="230" y="60" text-anchor="middle" font-size="9.5" fill="#1D1E1C">飞书/表格</text>
+        <rect x="202" y="76" width="56" height="22" rx="6" fill="#FFF" stroke="#1D1E1C" stroke-width="1.5"/>
+        <text x="230" y="91" text-anchor="middle" font-size="9.5" fill="#1D1E1C">剪辑软件</text>
+      </svg>`,
+
+      "workflow": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="16" y="36" width="54" height="40" rx="10" fill="#FFF" stroke="#1D1E1C" stroke-width="1.8"/>
+        <text x="43" y="60" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1D1E1C">1. 洗菜</text>
+        <rect x="86" y="36" width="54" height="40" rx="10" fill="#FFF" stroke="#1D1E1C" stroke-width="1.8"/>
+        <text x="113" y="60" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1D1E1C">2. 切菜</text>
+        <rect x="156" y="36" width="54" height="40" rx="10" fill="#FDF2E7" stroke="#E86A17" stroke-width="1.8"/>
+        <text x="183" y="60" text-anchor="middle" font-size="10.5" font-weight="700" fill="#E86A17">3. 炒菜</text>
+        <rect x="226" y="36" width="40" height="40" rx="10" fill="#EAF4EE" stroke="#1F5C42" stroke-width="2"/>
+        <text x="246" y="60" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1F5C42">出锅</text>
+        <path d="M72 56h12M142 56h12M212 56h12" stroke="#1D1E1C" stroke-width="1.8"/>
+      </svg>`,
+
+      "skill": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="34" y="24" width="106" height="66" rx="12" fill="#FDF2E7" stroke="#E86A17" stroke-width="2"/>
+        <path d="M68 24v-6a4 4 0 0 1 4-4h30a4 4 0 0 1 4 4v6" stroke="#E86A17" stroke-width="2"/>
+        <text x="87" y="51" text-anchor="middle" font-size="11.5" font-weight="800" fill="#E86A17">Skill 技能包</text>
+        <text x="87" y="71" text-anchor="middle" font-size="9.5" fill="#9C4710">步骤 + 标准 + 脚本</text>
+        <path d="M146 57h28" stroke="#1D1E1C" stroke-width="2"/>
+        <path d="M169 52l5 5-5 5" stroke="#1D1E1C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="180" y="30" width="68" height="54" rx="12" fill="#EAF4EE" stroke="#1F5C42" stroke-width="2"/>
+        <text x="214" y="54" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1F5C42">稳定复现</text>
+        <text x="214" y="70" text-anchor="middle" font-size="9.5" fill="#1F5C42">高手水准</text>
+      </svg>`,
+
+      "distillation": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="24" y="20" width="84" height="72" rx="12" fill="#FFF" stroke="#1D1E1C" stroke-width="1.8"/>
+        <text x="66" y="48" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1D1E1C">高手经验</text>
+        <text x="66" y="65" text-anchor="middle" font-size="9.5" fill="#868981">/ 大模型</text>
+        <path d="M114 40l40 16-40 16z" fill="#F0ECE2" stroke="#1D1E1C" stroke-width="1.6" stroke-linejoin="round"/>
+        <text x="130" y="59" text-anchor="middle" font-size="8.5" font-weight="700" fill="#565A54">提炼</text>
+        <path d="M158 56h18" stroke="#E86A17" stroke-width="2"/>
+        <rect x="180" y="28" width="76" height="56" rx="14" fill="#FDF2E7" stroke="#E86A17" stroke-width="2"/>
+        <text x="218" y="52" text-anchor="middle" font-size="10.5" font-weight="800" fill="#E86A17">浓缩精华</text>
+        <text x="218" y="69" text-anchor="middle" font-size="9.5" fill="#9C4710">Skill / 小模型</text>
+      </svg>`,
+
+      "reasoning": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="18" y="38" width="48" height="36" rx="9" fill="#FFF" stroke="#1D1E1C" stroke-width="1.8"/>
+        <text x="42" y="60" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1D1E1C">难题</text>
+        <rect x="82" y="18" width="114" height="76" rx="14" fill="#EBF2FA" stroke="#224D7A" stroke-width="1.8" stroke-dasharray="4 3"/>
+        <text x="139" y="38" text-anchor="middle" font-size="9.5" font-weight="700" fill="#224D7A">内部慢思考</text>
+        <text x="139" y="57" text-anchor="middle" font-size="9.5" fill="#1D1E1C">① 拆框架 → ② 推演</text>
+        <text x="139" y="75" text-anchor="middle" font-size="9.5" fill="#1D1E1C">③ 自己反驳并修正</text>
+        <rect x="212" y="38" width="50" height="36" rx="9" fill="#EAF4EE" stroke="#1F5C42" stroke-width="2"/>
+        <text x="237" y="60" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1F5C42">稳答</text>
+        <path d="M68 56h12M198 56h12" stroke="#1D1E1C" stroke-width="1.8"/>
+      </svg>`,
+
+      "vibe-coding": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="20" y="26" width="96" height="60" rx="12" fill="#FFF" stroke="#1D1E1C" stroke-width="1.8"/>
+        <text x="68" y="49" text-anchor="middle" font-size="10" font-weight="700" fill="#1D1E1C">自然语言聊需求</text>
+        <text x="68" y="68" text-anchor="middle" font-size="9.5" fill="#E86A17">“暖白杂志风卡片”</text>
+        <path d="M122 56h26" stroke="#E86A17" stroke-width="2"/>
+        <path d="M143 51l5 5-5 5" stroke="#E86A17" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="156" y="20" width="104" height="72" rx="12" fill="#EAF4EE" stroke="#1F5C42" stroke-width="2"/>
+        <rect x="166" y="32" width="38" height="22" rx="5" fill="#FFF"/>
+        <rect x="210" y="32" width="38" height="22" rx="5" fill="#FFF"/>
+        <rect x="166" y="60" width="82" height="20" rx="5" fill="#FDF2E7"/>
+        <text x="207" y="74" text-anchor="middle" font-size="9.5" font-weight="700" fill="#E86A17">直接长出网页</text>
+      </svg>`,
+
+      "api": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="18" y="34" width="66" height="44" rx="10" fill="#FFF" stroke="#1D1E1C" stroke-width="1.8"/>
+        <text x="51" y="60" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1D1E1C">你的软件</text>
+        <rect x="108" y="32" width="64" height="48" rx="12" fill="#FEF4E4" stroke="#E86A17" stroke-width="2"/>
+        <text x="140" y="53" text-anchor="middle" font-size="10" font-weight="800" fill="#E86A17">API Key</text>
+        <text x="140" y="69" text-anchor="middle" font-size="9" fill="#8A4C0E">专属密码</text>
+        <rect x="196" y="34" width="66" height="44" rx="10" fill="#EAF4EE" stroke="#1F5C42" stroke-width="2"/>
+        <text x="229" y="60" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1F5C42">云端模型</text>
+        <path d="M86 56h20M174 56h20" stroke="#1D1E1C" stroke-width="1.8"/>
+      </svg>`,
+
+      "github": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="34" y="18" width="212" height="76" rx="14" fill="#FFF" stroke="#1D1E1C" stroke-width="2"/>
+        <text x="52" y="42" font-family="monospace" font-size="11.5" font-weight="700" fill="#1D1E1C">ai-glossary-2026</text>
+        <rect x="182" y="28" width="48" height="22" rx="11" fill="#FDF2E7" stroke="#E86A17" stroke-width="1.5"/>
+        <text x="206" y="43" text-anchor="middle" font-size="10" font-weight="700" fill="#E86A17">★ Star</text>
+        <rect x="52" y="56" width="76" height="24" rx="6" fill="#EAF4EE"/>
+        <text x="90" y="72" text-anchor="middle" font-size="9.5" font-weight="600" fill="#1F5C42">存代码 · 开源</text>
+        <rect x="138" y="56" width="92" height="24" rx="6" fill="#EBF2FA"/>
+        <text x="184" y="72" text-anchor="middle" font-size="9.5" font-weight="600" fill="#224D7A">Pages 免费托管</text>
+      </svg>`,
+
+      "frontend-backend": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="34" y="14" width="212" height="38" rx="10" fill="#FDF2E7" stroke="#E86A17" stroke-width="2"/>
+        <text x="140" y="37" text-anchor="middle" font-size="11" font-weight="800" fill="#E86A17">前端（HTML）· 看得见的页面与按钮</text>
+        <path d="M24 58h232" stroke="#CFC7B5" stroke-width="1.6" stroke-dasharray="4 4"/>
+        <rect x="34" y="64" width="212" height="34" rx="10" fill="#EBF2FA" stroke="#224D7A" stroke-width="1.8"/>
+        <text x="140" y="85" text-anchor="middle" font-size="10.5" font-weight="700" fill="#224D7A">后端 · 看不见的登录、算账与数据库</text>
+      </svg>`,
+
+      "terminal": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="30" y="18" width="220" height="76" rx="12" fill="#1D1E1C"/>
+        <circle cx="48" cy="32" r="3.5" fill="#E86A17"/><circle cx="60" cy="32" r="3.5" fill="#F2C94C"/><circle cx="72" cy="32" r="3.5" fill="#52B788"/>
+        <text x="46" y="57" font-family="monospace" font-size="11" fill="#74C69D">&gt; claude 整理这 28 个词</text>
+        <text x="46" y="77" font-family="monospace" font-size="10" fill="#A5ACA6">✓ 已直接和电脑底层对话</text>
+      </svg>`,
+
+      "debug": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="20" y="28" width="84" height="56" rx="11" fill="#FEF4E4" stroke="#E86A17" stroke-width="2"/>
+        <text x="62" y="53" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="800" fill="#E86A17">Error!</text>
+        <text x="62" y="70" text-anchor="middle" font-size="9.5" fill="#8A4C0E">页面报错了</text>
+        <path d="M108 56h62" stroke="#1D1E1C" stroke-width="1.8"/>
+        <rect x="116" y="43" width="46" height="26" rx="13" fill="#FFF" stroke="#1D1E1C" stroke-width="1.5"/>
+        <text x="139" y="60" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1D1E1C">丢给AI</text>
+        <rect x="176" y="28" width="84" height="56" rx="11" fill="#EAF4EE" stroke="#1F5C42" stroke-width="2"/>
+        <text x="218" y="53" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="800" fill="#1F5C42">Fixed ✓</text>
+        <text x="218" y="70" text-anchor="middle" font-size="9.5" fill="#1F5C42">自动修好了</text>
+      </svg>`,
+
+      "deploy": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="22" y="30" width="76" height="52" rx="10" fill="#FFF" stroke="#1D1E1C" stroke-width="1.8"/>
+        <text x="60" y="54" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1D1E1C">自己电脑</text>
+        <text x="60" y="70" text-anchor="middle" font-size="9" fill="#868981">仅自己可见</text>
+        <path d="M104 56h56" stroke="#E86A17" stroke-width="2.2" stroke-dasharray="4 3"/>
+        <text x="132" y="47" text-anchor="middle" font-size="10" font-weight="700" fill="#E86A17">部署上线</text>
+        <rect x="166" y="26" width="92" height="60" rx="14" fill="#EAF4EE" stroke="#1F5C42" stroke-width="2"/>
+        <text x="212" y="52" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#1F5C42">https://...</text>
+        <text x="212" y="70" text-anchor="middle" font-size="9.5" fill="#1F5C42">全世界都能点开</text>
+      </svg>`,
+
+      "open-source": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="22" y="22" width="110" height="68" rx="12" fill="#EAF4EE" stroke="#1F5C42" stroke-width="2"/>
+        <text x="77" y="48" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1F5C42">开源 · 公开秘方</text>
+        <text x="77" y="69" text-anchor="middle" font-size="9.5" fill="#1F5C42">免费下载 · 自由改造</text>
+        <rect x="148" y="22" width="110" height="68" rx="12" fill="#F0ECE2" stroke="#1D1E1C" stroke-width="1.8"/>
+        <text x="203" y="48" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1D1E1C">闭源 · 只卖成品</text>
+        <text x="203" y="69" text-anchor="middle" font-size="9.5" fill="#565A54">不公开源码 · 付费使用</text>
+      </svg>`,
+
+      "ai-native": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="20" y="26" width="106" height="60" rx="11" fill="#F0ECE2" stroke="#CFC7B5" stroke-width="1.6"/>
+        <text x="73" y="52" text-anchor="middle" font-size="10.5" font-weight="700" fill="#565A54">旧软件 + 补丁</text>
+        <text x="73" y="70" text-anchor="middle" font-size="9.5" fill="#868981">角落塞个 AI 按钮</text>
+        <rect x="144" y="22" width="116" height="68" rx="14" fill="#FDF2E7" stroke="#E86A17" stroke-width="2"/>
+        <text x="202" y="49" text-anchor="middle" font-size="11.5" font-weight="800" fill="#E86A17">AI Native 原生</text>
+        <text x="202" y="69" text-anchor="middle" font-size="9.5" fill="#9C4710">骨子里按 AI 重做流程</text>
+      </svg>`,
+
+      "agi": `<svg viewBox="0 0 280 112" fill="none">
+        <rect x="22" y="22" width="110" height="68" rx="14" fill="#EBF2FA" stroke="#224D7A" stroke-width="2"/>
+        <text x="77" y="48" text-anchor="middle" font-size="12" font-weight="800" fill="#224D7A">AGI</text>
+        <text x="77" y="69" text-anchor="middle" font-size="9.5" fill="#224D7A">全能通用大脑</text>
+        <rect x="148" y="22" width="110" height="68" rx="14" fill="#FDF2E7" stroke="#E86A17" stroke-width="2"/>
+        <text x="203" y="48" text-anchor="middle" font-size="11.5" font-weight="800" fill="#E86A17">具身智能</text>
+        <text x="203" y="69" text-anchor="middle" font-size="9.5" fill="#9C4710">装进机器人/汽车身体</text>
+      </svg>`
+    };
+
+    const TERMS = [
+      {
+        id: "llm", num: 1, layer: 1, diff: "新手必会",
+        name: "LLM（大语言模型）", en: "Large Language Model",
+        summary: "真正隔着屏幕跟你对话的那个「超级大脑」——读过海量书和网页，学会了人类语言规律。",
+        analogy: "豆包、DeepSeek 这些 App 只是手机里的「外壳和聊天窗口」，藏在后面思考、写字的那个脑子才叫 LLM。",
+        scene: "当你打开某个 AI 软件，在右下角切换不同模型时，你其实是在给同一个聊天框换不同的「大脑」。",
+        tip: "别把软件和模型混为一谈——同一个软件里换个更强的模型，回答质量可能直接翻倍。",
+        related: ["model-version", "multimodal", "agent"]
+      },
+      {
+        id: "model-version", num: 2, layer: 1, diff: "新手必会",
+        name: "模型版本与型号", en: "Model Version",
+        summary: "各家大模型具体的名字和代数，比如 GPT-6.3-Astra、Claude 4.6/4.7、Gemini 5.4/5.5、DeepSeek。",
+        analogy: "跟买 iPhone 16、17、18 一样，数字越大通常越新、越聪明；AI 一年能更新好几轮，所以常带小数点。",
+        scene: "做复杂方案、写代码或拆长视频时，选最新旗舰版；平时随便问个菜谱，用轻量快速版就够了。",
+        tip: "新手最容易踩的坑是用免费老模型，然后觉得「AI 好笨」——条件允许尽量先试最新旗舰版。",
+        related: ["llm", "reasoning"]
+      },
+      {
+        id: "multimodal", num: 3, layer: 1, diff: "新手必会",
+        name: "多模态", en: "Multimodal",
+        summary: "不再只会看字写字，而是能同时看图、听声音、看视频，甚至直接出图出视频的能力。",
+        analogy: "以前的大模型像只收发短信的笔友，多模态之后就像有了眼睛和耳朵的「全科医生」。",
+        scene: "把一条爆款短视频直接丢给 GPT-6.3-Astra，让它结合画面和口播拆解节奏；或者用 Seedance 3.5 生视频、Image 2.0 生图。",
+        tip: "多模态胜在什么都能看懂，但做极端专业任务（比如高清视频/精修图）时，还是配专门的专科模型更稳。",
+        related: ["llm", "gacha"]
+      },
+      {
+        id: "token", num: 4, layer: 1, diff: "新手必会",
+        name: "Token（词元）", en: "Token",
+        summary: "AI 把你的话和它的回答切成一小块一小块的「最小计量单位」，也是按量付费时的计费标准。",
+        analogy: "AI 世界的出租车里程表。中文里不一定一个字算 1 个 Token，有时一个词算 1 个，有时一个生僻字拆成好几个。",
+        scene: "你上传一份很长的 PDF、或者跟顶级模型连续聊一下午，突然提示「达到额度上限」，就是 Token 烧完了。",
+        tip: "千万别为了省 Token 把要求删得含糊不清——去掉废话和重复就行，关键需求一定要说透。",
+        related: ["context", "api"]
+      },
+      {
+        id: "hallucination", num: 5, layer: 1, diff: "新手必会",
+        name: "AI 幻觉", en: "Hallucination",
+        summary: "AI 一本正经地胡说八道，编出看起来特别像真的、但压根不存在的事实，而且它自己不觉得错了。",
+        analogy: "它写字的底层逻辑是「猜下一个最像的字」，就像我说「今天我非常高__」，你本能接「兴」——猜顺手了就会顺嘴往下编。",
+        scene: "让 AI 帮你找 5 篇论文参考文献，作者、年份、期刊名齐整齐整，去知网一查根本没这篇文章。",
+        tip: "凡是涉及数据、法条、文献、真实新闻的内容，一定要自己核实，或者丢给另一个 AI 交叉检查一遍。",
+        warn: true,
+        related: ["rag", "reasoning"]
+      },
+      {
+        id: "gacha", num: 6, layer: 1, diff: "新手必会",
+        name: "抽卡", en: "Re-rolling",
+        summary: "同样的照片、同样的提示词，点十次生成出十个不一样的结果，像玩游戏抽 SSR 一样挑最满意的那张。",
+        analogy: "AI 生成天生带随机性，每次生成都像开盲盒，手感好一发入魂，手气差得连抽七八次。",
+        scene: "用 AI 做封面图、人物三视图或生视频时，常常要连续跑 4–8 组，再从中选出构图最稳的一版。",
+        tip: "第一版不好看很正常，别急着全盘否定——先微调关键词再多抽两轮，往往就有惊喜。",
+        related: ["multimodal", "prompt"]
+      },
+      {
+        id: "prompt", num: 7, layer: 2, diff: "新手必会",
+        name: "Prompt（提示词）", en: "Prompt",
+        summary: "你发给 AI 的「任务说明书」，说清楚你要什么、给谁看、有什么要求和限制。",
+        analogy: "就像老板给员工派活：只说「帮我做个网站」，员工只能回你一堆正确的废话；把目标和标准讲明白，交付才靠谱。",
+        scene: "把模糊需求改写清楚，效果立马不一样：",
+        example: "差：「帮我做个记账网站」 → 好：「做一个给宝妈用的日常记账网页，手机端优先，能按买菜/育儿分类统计」",
+        tip: "会不会用 AI 的第一道分水岭，不是背什么神级咒语，而是能不能把脑子里模糊的想法说清楚。",
+        related: ["skill", "context"]
+      },
+      {
+        id: "context", num: 8, layer: 2, diff: "进阶提效",
+        name: "Context（上下文与窗口）", en: "Context & Window",
+        summary: "这一轮对话里 AI 能看到的全部聊天记录和文件叫上下文；它一次最多能装下多少内容，叫上下文窗口。",
+        analogy: "就像人的短期记忆桌面——桌子堆太满时，最开始放上去的纸会被挤掉，桌面太乱还会自己看串行。",
+        scene: "跟 AI 聊了二三十轮、又传了一堆杂乱资料后，发现它突然忘了你第一句强调的规矩，甚至越改越糊涂。",
+        tip: "每做完一个阶段（比如定完选题 → 定完提纲 → 开始写稿），把阶段成果复制出来，新开一个干净窗口继续。",
+        warn: true,
+        related: ["memory", "token", "rag"]
+      },
+      {
+        id: "memory", num: 9, layer: 2, diff: "新手必会",
+        name: "长期记忆", en: "Memory",
+        summary: "AI 跨对话窗口记住你是谁、你在做什么项目、你喜欢什么表达风格的能力。",
+        analogy: "普通对话像每次进门都换一个新实习生；开了长期记忆，就像带熟了的老搭档，不用天天重新自我介绍。",
+        scene: "你新开一个窗口说「帮我拟个标题」，它已经知道你在做 AI 科普号、偏好简洁不说教的风格。",
+        tip: "如果不确定手头这个 AI 有没有跨对话记忆，直接问它一句「你记得我是谁吗？」就能测出来。",
+        related: ["context", "knowledge-base"]
+      },
+      {
+        id: "knowledge-base", num: 10, layer: 2, diff: "进阶提效",
+        name: "知识库", en: "Knowledge Base",
+        summary: "把长期反复要用的资料（账号定位、周报规范、常用模板、参考文章）统一存进去的「专属资料柜」。",
+        analogy: "以前每次让 AI 干活都要重新翻文件发给它；建了知识库，资料就固定摆在它手边随时翻。",
+        scene: "自媒体人把自己的选题标准、往期爆款稿件存进知识库；职场人把部门业务规范存进去，写周报直接调用。",
+        tip: "知识库不在多而在干净——把过时和互相打架的文档定期清掉，AI 回答会准得多。",
+        related: ["rag", "markdown", "memory"]
+      },
+      {
+        id: "rag", num: 11, layer: 2, diff: "进阶提效",
+        name: "RAG（检索增强生成）", en: "Retrieval-Augmented Generation",
+        summary: "AI 回答前先去你的知识库里搜出最相关的几段话，再照着这些真实资料来回答的技术。",
+        analogy: "给 AI 配了一名手脚麻利的「资料员」——你存进去 100 篇文档，它不是每次从头背一遍，而是问到哪查到哪。",
+        scene: "你问「我上个月复盘里提到的 3 个选题是什么？」，系统先精准翻出上个月的复盘段落，再整理给你。",
+        tip: "RAG 是治「AI 胡说八道」最实用的办法之一：让它基于你给的资料答，而不是凭空瞎猜。",
+        related: ["knowledge-base", "hallucination", "context"]
+      },
+      {
+        id: "markdown", num: 12, layer: 2, diff: "进阶提效",
+        name: "Markdown", en: ".md",
+        summary: "一种只用简单符号（# 标题、**加粗**、- 列表）就能排版的纯文本格式，后缀是 .md。",
+        analogy: "去掉所有花哨字体和颜色的「极简版 Word」，轻巧、不乱码、人能看懂、AI 读起来更是丝滑。",
+        scene: "平时让 AI 帮你整理的笔记、知识库文档、项目说明书和 Skill 规则，几乎全都是 Markdown 格式。",
+        tip: "以后让 AI 帮你存文档，直接说「帮我存成 .md 格式」，比 Word 和 PDF 方便 AI 二次读取十倍。",
+        related: ["knowledge-base", "skill"]
+      },
+      {
+        id: "agent", num: 13, layer: 3, diff: "新手必会",
+        name: "Agent（智能体）", en: "AI Agent",
+        summary: "你只给它最终目标，它自己会读资料、拆步骤、调工具、干活、检查报错再修正，直到把成品交给你。",
+        analogy: "聊天框是只有嘴巴的「客服」（问一句答一句）；Agent 是长了手脚的「项目经理」（能自己把事闭环跑完）。",
+        scene: "在 Claude Code、Codex 或工作台里说「帮我整理这 4 条素材并做一个可上传 GitHub 的网页」，它自己查库、写稿、写代码、自测。",
+        tip: "判断是不是真 Agent 就看一件事：它能不能「看目标 → 拆计划 → 用工具 → 查结果 → 自己改错」跑完闭环。",
+        related: ["mcp", "workflow", "skill"]
+      },
+      {
+        id: "mcp", num: 14, layer: 3, diff: "进阶提效",
+        name: "MCP（模型上下文协议）", en: "Model Context Protocol",
+        summary: "让 AI 用一套统一标准，直接连上你的本地文件、飞书、数据库、剪辑软件等外部工具的接口规范。",
+        analogy: "AI 世界里的 Type-C 通用插口——以前连每个软件都要程序员单独写代码，现在像插充电线一样即插即用。",
+        scene: "接上飞书 MCP 或剪辑 MCP 后，AI 不再只是给你出文字建议，而是可以直接帮你读文档、建日程、改时间线。",
+        tip: "记住一条安全常识：MCP 只解决「怎么连上」，不等于自动拿走权限，账号登录和授权依然由你把关。",
+        warn: true,
+        related: ["agent", "api", "skill"]
+      },
+      {
+        id: "workflow", num: 15, layer: 3, diff: "进阶提效",
+        name: "Workflow（工作流）", en: "Workflow",
+        summary: "把一项复杂任务拆成先后固定的几个步骤，A 做完自动交给 B，B 做完交给 C 的自动化流水线。",
+        analogy: "就像做饭必须「先洗菜 → 再切菜 → 炒菜 → 装盘」，顺序不能乱，而且每一步都有验收标准。",
+        scene: "比如做一条视频：自动转录逐字稿 → 提炼要点 → 写初稿 → 生成标题与封面方案，按固定步骤一路跑下来。",
+        tip: "容易跟 Agent 搞混？一句话分清：Workflow 规定过程（走固定路线，稳）；Agent 规定目标（临场自己判断，活）。",
+        related: ["agent", "skill"]
+      },
+      {
+        id: "skill", num: 16, layer: 3, diff: "进阶提效",
+        name: "Skill（技能包）", en: "Agent Skill",
+        summary: "把某类专业任务的做事步骤、判断标准和脚本打包成一套可反复调用的标准作业手册（SOP）。",
+        analogy: "Prompt 管的是「这一次做什么」，Skill 管的是「以后每次遇到这类活，怎么都稳定干到高手水平」。",
+        scene: "比如音视频转录 Skill、去 AI 味写作 Skill、封面设计 Skill，装上之后 AI 每次自动照着专业流程来。",
+        tip: "凡是你重复教过 AI 三次以上的规矩，都值得沉淀成一个 Skill，一次写好、长期复利。",
+        related: ["distillation", "prompt", "agent"]
+      },
+      {
+        id: "distillation", num: 17, layer: 3, diff: "进阶提效",
+        name: "蒸馏（一词两义）", en: "Distillation",
+        summary: "2026 年 AI 圈最火的双义词：在技术上指用大模型教小模型，在创作者圈指「把一个高手的经验提炼成 Skill」。",
+        analogy: "像把一大锅高汤慢慢熬成浓缩精华——去掉废话和水分，只留下最核心的判断标准和操作步骤。",
+        scene: "研究一位顶级博主的 20 篇爆款内容，提炼出他怎么选切入点、怎么写前 5 秒钩子，打包成 AI 可调用的 Skill。",
+        tip: "既能看懂新闻里的「模型蒸馏」，也能自己上手把自己的拿手经验「蒸馏」成专属 AI 助理。",
+        related: ["skill", "open-source"]
+      },
+      {
+        id: "reasoning", num: 18, layer: 3, diff: "新手必会",
+        name: "深度思考与推理", en: "Deep Thinking / Reasoning",
+        summary: "推理是 AI 做多步逻辑分析、数学推导和排错的能力；深度思考（Pro 模式）是让它多想一会儿再回答。",
+        analogy: "就像给同事派活：简单查个快递随口回就行；做年度规划得让人花时间先列框架、再反复推敲。",
+        scene: "聊天界面里常见的「深度思考」按钮，点开后能看到它先自言自语理清逻辑，最后给出的方案严密很多。",
+        tip: "日常闲聊和简单改句不用开（慢且费额度）；遇到复杂决策、写代码、理长文结构时再打开，效果立竿见影。",
+        related: ["model-version", "hallucination"]
+      },
+      {
+        id: "vibe-coding", num: 19, layer: 4, diff: "新手必会",
+        name: "Vibe Coding（氛围编程）", en: "Vibe Coding",
+        summary: "哪怕一行代码都不会写，靠跟 AI 聊天提想法、看效果、提修改意见，直接做出网页、插件或小工具。",
+        analogy: "以前写代码像用老式手动调焦相机，门槛极高；Vibe Coding 就像傻瓜相机，你负责审美和想法，AI 负责写代码。",
+        scene: "比如你现在正在看的这个「AI 入门词汇图鉴」网页，就是通过自然语言一轮轮聊需求、选风格做出来的。",
+        tip: "做 Vibe Coding 最重要的能力不是懂语法，而是会描述你想要的感觉、布局和使用场景。",
+        related: ["frontend-backend", "github", "debug"]
+      },
+      {
+        id: "api", num: 20, layer: 4, diff: "动手造物",
+        name: "API 与 API Key", en: "API & API Key",
+        summary: "API 是软件之间互相借用大模型能力的通道；API Key 是用来证明「这是我买的额度」的专属密码。",
+        analogy: "API 像银行柜台窗口，API Key 就是你的银行卡密码——凭密码才能把后台的大模型能力取出来用。",
+        scene: "你在本地工具、工作台或 Agent 里配置某个厂商的模型时，就需要填一串 sk-... 开头的 API Key。",
+        tip: "API Key 千万别截图发群，更不要直接写死在代码里上传到公开 GitHub，应藏在本地 .env 文件里。",
+        warn: true,
+        related: ["mcp", "token", "github"]
+      },
+      {
+        id: "github", num: 21, layer: 4, diff: "动手造物",
+        name: "GitHub", en: "GitHub",
+        summary: "全世界开发者存放代码、开源分享工具的平台，还能免费把你的 HTML 网页托管上线（GitHub Pages）。",
+        analogy: "程序员界的「豆瓣 + 小红书」——上面的 Star（星标）就像收藏数，星越多通常越靠谱。",
+        scene: "想做什么小工具、找开源 Skill、或者把你做的网页免费发给全世界访问，第一步都可以去 GitHub。",
+        tip: "新手别被全英文吓到：想做任何东西前，先让 AI 去 GitHub 帮你搜搜有没有现成高星项目可以借鉴。",
+        related: ["deploy", "open-source", "vibe-coding"]
+      },
+      {
+        id: "frontend-backend", num: 22, layer: 4, diff: "动手造物",
+        name: "前端、后端与 HTML", en: "Frontend / Backend / HTML",
+        summary: "屏幕上你能看到、能点到的页面和动效叫前端（网页文件就是 HTML）；后台管登录、存数据、算账的叫后端。",
+        analogy: "开一家咖啡馆：装修、菜单、点单台是「前端」，后厨做咖啡和仓库记账是「后端」。",
+        scene: "做个人主页、作品集、词汇图鉴（纯前端 HTML）非常简单，AI 几分钟就能写好；要做多用户注册登录才需要后端。",
+        tip: "小白做第一个 AI 项目，强烈建议从「纯前端 HTML 工具」起步，零服务器成本，成就感来得最快。",
+        related: ["vibe-coding", "deploy"]
+      },
+      {
+        id: "terminal", num: 23, layer: 4, diff: "动手造物",
+        name: "Terminal（终端）", en: "Terminal / CLI",
+        summary: "电脑自带的文字对话小黑窗，用来直接敲命令控制电脑、运行脚本或启动强力 AI Agent。",
+        analogy: "一块直接跟电脑底层对话的「小黑板」，省去了到处找图标、点菜单的步骤。",
+        scene: "像 Claude Code、Codex 这类强力编程/办公 Agent，很多都是在终端里一句话帮你批量处理文件和工程。",
+        tip: "懒人小技巧：想告诉终端某个文件在哪，不用手打路径，直接把文件或文件夹拖进黑框就会自动填好。",
+        related: ["agent", "debug"]
+      },
+      {
+        id: "debug", num: 24, layer: 4, diff: "动手造物",
+        name: "Error 与 Debug", en: "Error & Debug",
+        summary: "Error 是程序卡壳时弹出的报错信息；Debug 是顺着报错把毛病找出来并修好的过程。",
+        analogy: "车子仪表盘亮故障灯就是 Error，修车师傅看故障码把零件修好就是 Debug。",
+        scene: "Vibe Coding 做网页或跑脚本时，偶尔会弹出一段红字报错或者某个按钮点不动。",
+        tip: "看到红字千万别慌——直接把报错截图或复制丢回给 AI 让它修，「用 AI 修 AI」永远最高效。",
+        related: ["vibe-coding", "terminal"]
+      },
+      {
+        id: "deploy", num: 25, layer: 4, diff: "动手造物",
+        name: "部署", en: "Deployment",
+        summary: "把只在你自己电脑上能打开的网页或工具，放到远程服务器上，生成一个谁都能点开的公开网址。",
+        analogy: "菜在自家厨房做好了叫「开发完成」，端上餐桌对外营业才叫「部署上线」。",
+        scene: "把你做好的 index.html 上传到 GitHub，在仓库设置里打开 GitHub Pages，1 分钟就能拿到专属链接分享。",
+        tip: "静态网页优先用 GitHub Pages、Vercel 或 Cloudflare Pages，个人项目几乎全是免费的。",
+        related: ["github", "frontend-backend"]
+      },
+      {
+        id: "open-source", num: 26, layer: 4, diff: "看懂圈子",
+        name: "开源与闭源", en: "Open / Closed Source",
+        summary: "开源是把代码或模型大方公开，谁都能免费下载、自己改着玩；闭源是藏起来不给看源码，只收门票让你用服务。",
+        analogy: "开源像公开秘方的家常菜，谁都能拿回去按自己口味改良；闭源像只卖成品的连锁餐厅。",
+        scene: "新闻里常夸 DeepSeek、Llama 开源，就是因为它们拉低了整个行业的门槛，让个人也能在本地跑强模型。",
+        tip: "开源不代表啥都能白嫖商用，用别人的开源项目做商业产品前，顺手看一眼它的 License（开源协议）。",
+        related: ["github", "distillation"]
+      },
+      {
+        id: "ai-native", num: 27, layer: 4, diff: "看懂圈子",
+        name: "AI Native（AI 原生）", en: "AI Native",
+        summary: "从第一天起就完全按 AI 的方式重新设计的产品、团队或工作流，而不是在旧软件角落里硬塞一个 AI 按钮。",
+        analogy: "就像 00 后、10 后天生就在手机时代长大，思路和老一代完全不同——AI Native 是骨子里就长在 AI 上的新物种。",
+        scene: "传统软件是人点 20 个按钮干活；AI Native 的软件是你先说目标，AI 做好 80%，你只负责最后拍板微调。",
+        tip: "以后评价一个新 AI 产品好不好用，可以问自己：它是真用 AI 重做了流程，还是只套了个壳？",
+        related: ["agent", "vibe-coding"]
+      },
+      {
+        id: "agi", num: 28, layer: 4, diff: "看懂圈子",
+        name: "AGI 与具身智能", en: "AGI & Embodied AI",
+        summary: "AGI（通用人工智能）指在几乎所有脑力活上都达到人类水平的终极目标；具身智能是装进机器人、汽车等物理身体里的 AI。",
+        analogy: "一个追求把「大脑」练到全能，一个追求给 AI 装上「真身体」，让它能走出屏幕帮人开车、做家务。",
+        scene: "刷科技新闻、看大佬访谈时最高频的两个未来方向词，2026 年末依然是全球巨头砸钱最多的赛道。",
+        tip: "平时刷行业大新闻看懂这两个词就够了，日常提效还是先把前面 3 层的工具用熟最实在。",
+        related: ["llm", "multimodal"]
+      }
+    ];
+
+    const THEME_KEY = "ai_glossary_2026_theme_v1";
+    const state = {
+      layer: "all",
+      diff: "all",
+      query: "",
+      activeModalId: null
+    };
+
+    const termMap = new Map(TERMS.map(t => [t.id, t]));
+    const layerMap = new Map(LAYERS.map(l => [l.id, l]));
+    const diffClassMap = {
+      "新手必会": "diff-basic",
+      "进阶提效": "diff-pro",
+      "动手造物": "diff-build",
+      "看懂圈子": "diff-trend"
+    };
+
+    const $ = id => document.getElementById(id);
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute("data-theme", theme);
+      safeSet(THEME_KEY, theme);
+      const icon = $("themeIcon");
+      if (theme === "dark") {
+        icon.innerHTML = '<circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>';
+      } else {
+        icon.innerHTML = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+      }
+    }
+
+    function initTheme() {
+      const saved = safeGet(THEME_KEY);
+      applyTheme(saved || "light");
+    }
+
+    function renderOverview() {
+      const topNodes = U_CHAIN.slice(0, 6);
+      const bottomNodes = U_CHAIN.slice(6, 12).reverse();
+
+      const nodeHtml = (item, stepNum) => `
+        <button class="u-node" type="button" data-open="${item.id}">
+          <span class="u-step">${String(stepNum).padStart(2, "0")}</span>
+          <span class="u-name">${item.name}</span>
+          <span class="u-role">${item.role}</span>
+        </button>
+      `;
+
+      $("uChainRoot").innerHTML = `
+        <div class="u-chain u-chain-desktop">
+          <div class="u-row u-row-top">
+            ${topNodes.map((item, i) => nodeHtml(item, i + 1)).join("")}
+          </div>
+          <div class="u-turn-bar" aria-hidden="true">
+            <div class="u-turn-cell">↓</div>
+          </div>
+          <div class="u-row u-row-bottom">
+            ${bottomNodes.map((item, i) => nodeHtml(item, 12 - i)).join("")}
+          </div>
+        </div>
+        <div class="u-row-mobile">
+          ${U_CHAIN.map((item, i) => nodeHtml(item, i + 1)).join("")}
+        </div>
+      `;
+    }
+
+    function renderControls() {
+      const layerItems = [{ id: "all", short: `全部 (${TERMS.length})` }].concat(
+        LAYERS.map(l => ({
+          id: String(l.id),
+          short: `${l.short} (${TERMS.filter(t => t.layer === l.id).length})`
+        }))
+      );
+      $("layerTabs").innerHTML = layerItems.map(item => `
+        <button
+          class="filter-pill ${String(state.layer) === item.id ? "active" : ""}"
+          type="button" role="tab"
+          aria-selected="${String(state.layer) === item.id}"
+          data-layer="${item.id}"
+        >${item.short}</button>
+      `).join("");
+
+      $("diffFilters").innerHTML = DIFFS.map(d => `
+        <button class="sub-pill ${state.diff === d.id ? "active" : ""}" type="button" data-diff="${d.id}">${d.label}</button>
+      `).join("");
+    }
+
+    function getFilteredTerms() {
+      const q = state.query.trim().toLowerCase();
+      return TERMS.filter(t => {
+        if (state.layer !== "all" && String(t.layer) !== String(state.layer)) return false;
+        if (state.diff !== "all" && t.diff !== state.diff) return false;
+        if (q) {
+          const hay = [t.name, t.en, t.summary, t.analogy, t.scene, t.tip, t.example || "", t.diff].join(" ").toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    const CARD_IMAGES = {
+      "llm": "assets/cards/01-llm.jpg",
+      "model-version": "assets/cards/02-model-version.jpg",
+      "multimodal": "assets/cards/03-multimodal.jpg",
+      "token": "assets/cards/04-token.jpg",
+      "hallucination": "assets/cards/05-hallucination.jpg",
+      "gacha": "assets/cards/06-gacha.jpg",
+      "prompt": "assets/cards/07-prompt.jpg",
+      "context": "assets/cards/08-context.jpg",
+      "memory": "assets/cards/09-memory.jpg",
+      "knowledge-base": "assets/cards/10-knowledge-base.jpg",
+      "rag": "assets/cards/11-rag.jpg",
+      "markdown": "assets/cards/12-markdown.jpg",
+      "agent": "assets/cards/13-agent.jpg",
+      "mcp": "assets/cards/14-mcp.jpg",
+      "workflow": "assets/cards/15-workflow.jpg",
+      "skill": "assets/cards/16-skill.jpg",
+      "distillation": "assets/cards/17-distillation.jpg",
+      "reasoning": "assets/cards/18-reasoning.jpg",
+      "vibe-coding": "assets/cards/19-vibe-coding.jpg",
+      "api": "assets/cards/20-api.jpg",
+      "github": "assets/cards/21-github.jpg",
+      "frontend-backend": "assets/cards/22-frontend-backend.jpg",
+      "terminal": "assets/cards/23-terminal.jpg",
+      "debug": "assets/cards/24-debug.jpg",
+      "deploy": "assets/cards/25-deploy.jpg",
+      "open-source": "assets/cards/26-open-source.jpg",
+      "ai-native": "assets/cards/27-ai-native.jpg",
+      "agi": "assets/cards/28-agi.jpg"
+    };
+
+    function renderVisual(id, alt) {
+      if (CARD_IMAGES[id]) {
+        return `<img class="card-art" src="${CARD_IMAGES[id]}" alt="${alt}" loading="lazy" />`;
+      }
+      return ILLUSTRATIONS[id] || "";
+    }
+
+    function renderCard(t) {
+      const numStr = String(t.num).padStart(2, "0");
+      const hasImg = Boolean(CARD_IMAGES[t.id]);
+      return `
+        <article class="term-card" data-open="${t.id}" tabindex="0" role="button" aria-label="查看 ${t.name} 详情">
+          <div class="card-visual ${hasImg ? "has-img" : ""}">
+            <span class="visual-num">#${numStr}</span>
+            <span class="diff-tag visual-diff ${diffClassMap[t.diff] || ""}">${t.diff}</span>
+            ${renderVisual(t.id, t.name)}
+          </div>
+          <div class="card-body">
+            <div class="card-title-line">
+              <h3 class="term-name">${t.name}</h3>
+              <span class="term-en">${t.en}</span>
+            </div>
+            <p class="term-summary">${t.summary}</p>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderTerms() {
+      const container = $("layersContainer");
+      const visible = getFilteredTerms();
+
+      if (!visible.length) {
+        container.innerHTML = `
+          <div class="empty-state">
+            <p>没有匹配的词条</p>
+            <button type="button" id="clearFiltersBtn">清空筛选</button>
+          </div>
+        `;
+        return;
+      }
+
+      const grouped = LAYERS.map(layer => ({
+        layer,
+        items: visible.filter(t => t.layer === layer.id)
+      })).filter(g => g.items.length > 0);
+
+      container.innerHTML = grouped.map(({ layer, items }) => `
+        <section class="layer-section">
+          <div class="layer-head">
+            <h2 class="layer-title">
+              <span class="layer-num">0${layer.id}</span>
+              <span>${layer.name}</span>
+            </h2>
+            <span class="layer-count">${items.length} 张卡片</span>
+          </div>
+          <div class="cards-grid">
+            ${items.map(t => renderCard(t)).join("")}
+          </div>
+        </section>
+      `).join("");
+    }
+
+    function openModal(id) {
+      const t = termMap.get(id);
+      if (!t) return;
+      state.activeModalId = id;
+      const numStr = String(t.num).padStart(2, "0");
+      const layerObj = layerMap.get(t.layer);
+      const idx = TERMS.findIndex(item => item.id === id);
+      const prevId = TERMS[(idx - 1 + TERMS.length) % TERMS.length].id;
+      const nextId = TERMS[(idx + 1) % TERMS.length].id;
+
+      const relatedHtml = t.related && t.related.length ? `
+        <div class="related-row">
+          <span class="related-label">关联词</span>
+          ${t.related.map(rid => {
+            const rt = termMap.get(rid);
+            if (!rt) return "";
+            return `<button class="related-link" type="button" data-open="${rid}">${rt.name.split("（")[0]}</button>`;
+          }).join("")}
+        </div>
+      ` : "";
+
+      $("modalCard").innerHTML = `
+        <div class="modal-visual ${CARD_IMAGES[t.id] ? "has-img" : ""}">
+          <button class="modal-close" id="modalCloseBtn" type="button" aria-label="关闭弹窗">×</button>
+          ${renderVisual(t.id, t.name)}
+        </div>
+        <div class="modal-body">
+          <div class="modal-meta">
+            <span>#${numStr}</span>
+            <span>·</span>
+            <span>${layerObj.short}</span>
+            <span>·</span>
+            <span>${t.en}</span>
+            <span class="diff-tag ${diffClassMap[t.diff] || ""}" style="margin-left:auto">${t.diff}</span>
+          </div>
+          <h2 class="modal-title">${t.name}</h2>
+          <p class="modal-summary">${t.summary}</p>
+          <div class="modal-mini-cards">
+            <div class="mini-card">
+              <div class="mini-card-head">大白话类比</div>
+              <div>${t.analogy}</div>
+            </div>
+            <div class="mini-card">
+              <div class="mini-card-head">什么时候会碰到</div>
+              <div>${t.scene}</div>
+              ${t.example ? `<div class="example-quote">${t.example}</div>` : ""}
+            </div>
+            <div class="mini-card ${t.warn ? "warn-card" : "tip-card"}">
+              <div class="mini-card-head">${t.warn ? "避坑提醒" : "使用建议"}</div>
+              <div>${t.tip}</div>
+            </div>
+          </div>
+          <div class="modal-footer">
+            ${relatedHtml}
+            <div class="modal-nav">
+              <button class="nav-step-btn" type="button" data-open="${prevId}">← 上一张</button>
+              <button class="nav-step-btn" type="button" data-open="${nextId}">下一张 →</button>
+            </div>
+          </div>
+        </div>
+      `;
+
+      const backdrop = $("modalBackdrop");
+      backdrop.classList.add("open");
+      backdrop.setAttribute("aria-hidden", "false");
+      document.body.classList.add("modal-open");
+      $("modalCard").scrollTop = 0;
+    }
+
+    function closeModal() {
+      state.activeModalId = null;
+      const backdrop = $("modalBackdrop");
+      backdrop.classList.remove("open");
+      backdrop.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("modal-open");
+    }
+
+    function bindEvents() {
+      document.addEventListener("click", e => {
+        if (e.target.id === "modalBackdrop" || e.target.id === "modalCloseBtn") {
+          closeModal();
+          return;
+        }
+
+        const openBtn = e.target.closest("[data-open]");
+        if (openBtn) {
+          openModal(openBtn.dataset.open);
+          return;
+        }
+
+        const layerBtn = e.target.closest("[data-layer]");
+        if (layerBtn) { state.layer = layerBtn.dataset.layer; renderControls(); renderTerms(); return; }
+
+        const diffBtn = e.target.closest("[data-diff]");
+        if (diffBtn) { state.diff = diffBtn.dataset.diff; renderControls(); renderTerms(); return; }
+
+        if (e.target.id === "clearFiltersBtn") {
+          state.layer = "all"; state.diff = "all"; state.query = "";
+          $("searchInput").value = ""; $("searchClear").classList.remove("visible");
+          renderControls(); renderTerms(); return;
+        }
+      });
+
+      const searchInput = $("searchInput");
+      const searchClear = $("searchClear");
+      searchInput.addEventListener("input", e => {
+        state.query = e.target.value;
+        searchClear.classList.toggle("visible", state.query.length > 0);
+        renderTerms();
+      });
+
+      searchClear.addEventListener("click", () => {
+        state.query = ""; searchInput.value = "";
+        searchClear.classList.remove("visible"); searchInput.focus(); renderTerms();
+      });
+
+      $("themeToggle").addEventListener("click", () => {
+        const current = document.documentElement.getAttribute("data-theme");
+        applyTheme(current === "dark" ? "light" : "dark");
+      });
+
+      document.addEventListener("keydown", e => {
+        if (state.activeModalId) {
+          if (e.key === "Escape") return closeModal();
+          const idx = TERMS.findIndex(item => item.id === state.activeModalId);
+          if (e.key === "ArrowRight") return openModal(TERMS[(idx + 1) % TERMS.length].id);
+          if (e.key === "ArrowLeft") return openModal(TERMS[(idx - 1 + TERMS.length) % TERMS.length].id);
+          return;
+        }
+        if (e.key === "/" && document.activeElement !== searchInput && !e.metaKey && !e.ctrlKey) {
+          e.preventDefault(); searchInput.focus();
+        } else if (e.key === "Escape" && document.activeElement === searchInput) {
+          searchInput.blur();
+        } else if (e.key === "Enter" && document.activeElement?.dataset?.open) {
+          openModal(document.activeElement.dataset.open);
+        }
+      });
+    }
+
+    initTheme();
+    renderOverview();
+    renderControls();
+    renderTerms();
+    bindEvents();
+  </script>
+</body>
+</html>
