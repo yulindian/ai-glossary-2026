@@ -836,15 +836,15 @@
       { id: 1, name: "先认识你每天打开的 AI", short: "1. 认识模型" },
       { id: 2, name: "怎么让 AI 听懂你、不失忆", short: "2. 用好 AI" },
       { id: 3, name: "从「陪聊」到「帮你干活」", short: "3. 让 AI 干活" },
-      { id: 4, name: "小白也能动手做东西 & 看懂圈子", short: "4. 造物与圈子" }
+      { id: 4, name: "动手做产品与看懂趋势", short: "4. 动手做产品" }
     ];
 
     const DIFFS = [
       { id: "all", label: "全部难度" },
       { id: "新手必会", label: "新手必会" },
       { id: "进阶提效", label: "进阶提效" },
-      { id: "动手造物", label: "动手造物" },
-      { id: "看懂圈子", label: "看懂圈子" }
+      { id: "动手实操", label: "动手实操" },
+      { id: "行业趋势", label: "行业趋势" }
     ];
 
     const U_CHAIN = [
@@ -1359,7 +1359,7 @@
         related: ["frontend-backend", "github", "debug"]
       },
       {
-        id: "api", num: 20, layer: 4, diff: "动手造物",
+        id: "api", num: 20, layer: 4, diff: "动手实操",
         name: "API 与 API Key", en: "API & API Key",
         summary: "API 是软件之间互相借用大模型能力的通道；API Key 是用来证明「这是我买的额度」的专属密码。",
         analogy: "API 像银行柜台窗口，API Key 就是你的银行卡密码——凭密码才能把后台的大模型能力取出来用。",
@@ -1369,7 +1369,7 @@
         related: ["mcp", "token", "github"]
       },
       {
-        id: "github", num: 21, layer: 4, diff: "动手造物",
+        id: "github", num: 21, layer: 4, diff: "动手实操",
         name: "GitHub", en: "GitHub",
         summary: "全世界开发者存放代码、开源分享工具的平台，还能免费把你的 HTML 网页托管上线（GitHub Pages）。",
         analogy: "程序员界的「豆瓣 + 小红书」——上面的 Star（星标）就像收藏数，星越多通常越靠谱。",
@@ -1378,7 +1378,7 @@
         related: ["deploy", "open-source", "vibe-coding"]
       },
       {
-        id: "frontend-backend", num: 22, layer: 4, diff: "动手造物",
+        id: "frontend-backend", num: 22, layer: 4, diff: "动手实操",
         name: "前端、后端与 HTML", en: "Frontend / Backend / HTML",
         summary: "屏幕上你能看到、能点到的页面和动效叫前端（网页文件就是 HTML）；后台管登录、存数据、算账的叫后端。",
         analogy: "开一家咖啡馆：装修、菜单、点单台是「前端」，后厨做咖啡和仓库记账是「后端」。",
@@ -1387,7 +1387,7 @@
         related: ["vibe-coding", "deploy"]
       },
       {
-        id: "terminal", num: 23, layer: 4, diff: "动手造物",
+        id: "terminal", num: 23, layer: 4, diff: "动手实操",
         name: "Terminal（终端）", en: "Terminal / CLI",
         summary: "电脑自带的文字对话小黑窗，用来直接敲命令控制电脑、运行脚本或启动强力 AI Agent。",
         analogy: "一块直接跟电脑底层对话的「小黑板」，省去了到处找图标、点菜单的步骤。",
@@ -1396,7 +1396,7 @@
         related: ["agent", "debug"]
       },
       {
-        id: "debug", num: 24, layer: 4, diff: "动手造物",
+        id: "debug", num: 24, layer: 4, diff: "动手实操",
         name: "Error 与 Debug", en: "Error & Debug",
         summary: "Error 是程序卡壳时弹出的报错信息；Debug 是顺着报错把毛病找出来并修好的过程。",
         analogy: "车子仪表盘亮故障灯就是 Error，修车师傅看故障码把零件修好就是 Debug。",
@@ -1405,7 +1405,7 @@
         related: ["vibe-coding", "terminal"]
       },
       {
-        id: "deploy", num: 25, layer: 4, diff: "动手造物",
+        id: "deploy", num: 25, layer: 4, diff: "动手实操",
         name: "部署", en: "Deployment",
         summary: "把只在你自己电脑上能打开的网页或工具，放到远程服务器上，生成一个谁都能点开的公开网址。",
         analogy: "菜在自家厨房做好了叫「开发完成」，端上餐桌对外营业才叫「部署上线」。",
@@ -1414,7 +1414,7 @@
         related: ["github", "frontend-backend"]
       },
       {
-        id: "open-source", num: 26, layer: 4, diff: "看懂圈子",
+        id: "open-source", num: 26, layer: 4, diff: "行业趋势",
         name: "开源与闭源", en: "Open / Closed Source",
         summary: "开源是把代码或模型大方公开，谁都能免费下载、自己改着玩；闭源是藏起来不给看源码，只收门票让你用服务。",
         analogy: "开源像公开秘方的家常菜，谁都能拿回去按自己口味改良；闭源像只卖成品的连锁餐厅。",
@@ -1423,7 +1423,7 @@
         related: ["github", "distillation"]
       },
       {
-        id: "ai-native", num: 27, layer: 4, diff: "看懂圈子",
+        id: "ai-native", num: 27, layer: 4, diff: "行业趋势",
         name: "AI Native（AI 原生）", en: "AI Native",
         summary: "从第一天起就完全按 AI 的方式重新设计的产品、团队或工作流，而不是在旧软件角落里硬塞一个 AI 按钮。",
         analogy: "就像 00 后、10 后天生就在手机时代长大，思路和老一代完全不同——AI Native 是骨子里就长在 AI 上的新物种。",
@@ -1432,7 +1432,7 @@
         related: ["agent", "vibe-coding"]
       },
       {
-        id: "agi", num: 28, layer: 4, diff: "看懂圈子",
+        id: "agi", num: 28, layer: 4, diff: "行业趋势",
         name: "AGI 与具身智能", en: "AGI & Embodied AI",
         summary: "AGI（通用人工智能）指在几乎所有脑力活上都达到人类水平的终极目标；具身智能是装进机器人、汽车等物理身体里的 AI。",
         analogy: "一个追求把「大脑」练到全能，一个追求给 AI 装上「真身体」，让它能走出屏幕帮人开车、做家务。",
@@ -1455,8 +1455,8 @@
     const diffClassMap = {
       "新手必会": "diff-basic",
       "进阶提效": "diff-pro",
-      "动手造物": "diff-build",
-      "看懂圈子": "diff-trend"
+      "动手实操": "diff-build",
+      "行业趋势": "diff-trend"
     };
 
     const $ = id => document.getElementById(id);

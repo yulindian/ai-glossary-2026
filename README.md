@@ -9,7 +9,7 @@
 1. **先认识你每天打开的 AI（6 词）**：LLM、模型版本与型号、多模态、Token、AI 幻觉、抽卡
 2. **怎么让 AI 听懂你、不失忆（6 词）**：Prompt、Context（上下文与窗口）、长期记忆、知识库、RAG、Markdown
 3. **从「陪聊」到「帮你干活」（6 词）**：Agent、MCP、Workflow、Skill、蒸馏（一词两义）、深度思考与推理
-4. **小白也能动手做东西 & 看懂圈子（10 词）**：Vibe Coding、API 与 API Key、GitHub、前端/后端与 HTML、Terminal、Error 与 Debug、部署、开源与闭源、AI Native、AGI 与具身智能
+4. **动手做产品与看懂趋势（10 词）**：Vibe Coding、API 与 API Key、GitHub、前端/后端与 HTML、Terminal、Error 与 Debug、部署、开源与闭源、AI Native、AGI 与具身智能
 
 ## 页面特点
 
